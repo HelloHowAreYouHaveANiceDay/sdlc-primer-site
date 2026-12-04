@@ -1,0 +1,47 @@
+<h1>sdlc-primer-site</h1>
+<p>The companion site for <em>The Building Probable Primer to Software Development</em>.
+Live at https://hellohowareyouhaveaniceday.github.io/sdlc-primer-site/</p>
+<p>Every step in the post is a real commit in this repo's history (<code>git log</code>).</p>
+<table>
+<thead>
+<tr>
+<th>File</th>
+<th>What it is</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td><code>index.md</code></td>
+<td>The page, written in Markdown</td>
+</tr>
+<tr>
+<td><code>_includes/base.njk</code></td>
+<td>The template the page is poured into</td>
+</tr>
+<tr>
+<td><code>package.json</code></td>
+<td>The packages this site borrows (Eleventy) and its scripts</td>
+</tr>
+<tr>
+<td><code>package-lock.json</code></td>
+<td>The exact versions installed, so every machine gets the same ones</td>
+</tr>
+<tr>
+<td><code>test.js</code></td>
+<td>A tiny test: the built page must have a title and a heading</td>
+</tr>
+<tr>
+<td><code>.github/workflows/deploy.yml</code></td>
+<td>The robot: on every push to <code>main</code>, install, build, test, publish</td>
+</tr>
+<tr>
+<td><code>.github/workflows/monitor.yml</code></td>
+<td>The watchman: every day, load the live site and fail loudly if it is broken</td>
+</tr>
+</tbody>
+</table>
+<p>Run it yourself:</p>
+<p>npm ci          # install the exact packages
+npm start       # preview at http://localhost:8080
+npm run build   # build the site into _site/
+npm test        # check the build</p>
